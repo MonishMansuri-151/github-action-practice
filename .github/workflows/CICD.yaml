@@ -20,7 +20,7 @@ jobs:
     runs-on:  ubuntu-latest
     steps:
       - name: running test cases 
-        run: echo "testing teh app "
+        run: echo "testing teh app"
   deploy:
     needs: [build,test]
     runs-on: ubuntu-latest
